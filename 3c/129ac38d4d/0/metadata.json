@@ -1,0 +1,140 @@
+{
+  "cli_version": "0.7.7",
+  "checkpoint_id": "3c129ac38d4d",
+  "session_id": "8a36cfd6-f5ce-4b4c-8d40-ac5003fe437e",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-19T15:00:16.587251Z",
+  "branch": "alee/since-same-fileset",
+  "checkpoints_count": 2,
+  "save_step_count": 3,
+  "files_touched": [
+    "src/archy/diff_since.py",
+    "src/archy/gitcheckout.py",
+    "src/archy/gitcheckout_overlay.py",
+    "src/archy/smell_diff.py",
+    "tests/test_diff_since_unarchived.py"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-sonnet-5-5",
+  "turn_id": "e375c707dfe8",
+  "token_usage": {
+    "input_tokens": 3930,
+    "cache_creation_tokens": 3320993,
+    "cache_read_tokens": 397165474,
+    "output_tokens": 975434,
+    "api_call_count": 1932
+  },
+  "skill_events_version": 1,
+  "skill_events": [
+    {
+      "id": "prompt-skill-claude-code-loop-2026-12-18T16:22:59.532677Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "loop"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "195c753605b7",
+      "timestamp": "2026-12-18T16:22:59.532677Z",
+      "native": {
+        "command": "/loop"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/loop",
+        "default_collapsed": true
+      }
+    },
+    {
+      "id": "claude-skill-toolu_011fL9ASDLjgnz46acbYN167",
+      "event_type": "tool_invocation",
+      "skill": {
+        "name": "deepwork:review"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "skill_tool_use",
+        "confidence": "explicit"
+      },
+      "turn_id": "e375c707dfe8",
+      "transcript_anchor": {
+        "unit": "line",
+        "start": 710,
+        "end": 711,
+        "entry_ids": [
+          "6b7c4ee8-ea37-4fc9-9df1-7059ee5134d3"
+        ],
+        "tool_use_id": "toolu_011fL9ASDLjgnz46acbYN167"
+      },
+      "native": {
+        "tool_name": "Skill",
+        "tool_use_id": "toolu_011fL9ASDLjgnz46acbYN167"
+      },
+      "collapse": {
+        "target": "tool_pair",
+        "label": "Skill: deepwork:review",
+        "default_collapsed": true
+      }
+    }
+  ],
+  "session_metrics": {
+    "turn_count": 52
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-12-19T15:00:14.991373Z",
+    "agent_lines": 216,
+    "agent_removed": 4,
+    "human_added": 9,
+    "human_modified": 2,
+    "human_removed": 0,
+    "total_committed": 227,
+    "total_lines_changed": 233,
+    "agent_percentage": 94.4206008583691,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 6,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0,
+      "user_added_per_file": {
+        ".cursor/mcp.json": 3,
+        ".gemini/settings.json": 3
+      }
+    },
+    {
+      "checkpoint_number": 3,
+      "user_lines_added": 6,
+      "user_lines_removed": 0,
+      "agent_lines_added": 200,
+      "agent_lines_removed": 2,
+      "user_added_per_file": {
+        ".cursor/mcp.json": 3,
+        ".gemini/settings.json": 3
+      }
+    },
+    {
+      "checkpoint_number": 4,
+      "user_lines_added": 17,
+      "user_lines_removed": 2,
+      "agent_lines_added": 218,
+      "agent_lines_removed": 4,
+      "user_added_per_file": {
+        ".cursor/mcp.json": 3,
+        ".gemini/settings.json": 3,
+        "src/archy/gitlog.py": 1,
+        "src/archy/health.py": 2,
+        "tests/test_safety_claims.py": 8
+      },
+      "user_removed_per_file": {
+        "src/archy/health.py": 1,
+        "tests/test_safety_claims.py": 1
+      }
+    }
+  ]
+}
