@@ -1,0 +1,27 @@
+{
+  "cli_version": "0.7.7",
+  "checkpoint_id": "74ed0a50e5e9",
+  "strategy": "manual-commit",
+  "branch": "alee/stable-root-name",
+  "checkpoints_count": 2,
+  "files_touched": [
+    "src/archy/gitcheckout.py",
+    "tests/test_diff_since.py",
+    "tests/test_diff_since_unarchived.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/74/ed0a50e5e9/0/metadata.json",
+      "transcript": "/74/ed0a50e5e9/0/full.jsonl",
+      "content_hash": "/74/ed0a50e5e9/0/content_hash.txt",
+      "prompt": "/74/ed0a50e5e9/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 4016,
+    "cache_creation_tokens": 3381374,
+    "cache_read_tokens": 407937839,
+    "output_tokens": 992793,
+    "api_call_count": 1971
+  }
+}
