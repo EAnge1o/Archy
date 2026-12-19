@@ -1,0 +1,27 @@
+{
+  "cli_version": "0.7.7",
+  "checkpoint_id": "56d41f370edd",
+  "strategy": "manual-commit",
+  "branch": "alee/since-cold-scan",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "src/archy/graph.py",
+    "src/archy/graph_discovery.py",
+    "src/archy/graph_ref_scan.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/56/d41f370edd/0/metadata.json",
+      "transcript": "/56/d41f370edd/0/full.jsonl",
+      "content_hash": "/56/d41f370edd/0/content_hash.txt",
+      "prompt": "/56/d41f370edd/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 4092,
+    "cache_creation_tokens": 3442326,
+    "cache_read_tokens": 419947273,
+    "output_tokens": 1006173,
+    "api_call_count": 2007
+  }
+}
