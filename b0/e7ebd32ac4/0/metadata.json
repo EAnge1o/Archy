@@ -1,0 +1,123 @@
+{
+  "cli_version": "0.7.7",
+  "checkpoint_id": "b0e7ebd32ac4",
+  "session_id": "8a36cfd6-f5ce-4b4c-8d40-ac5003fe437e",
+  "strategy": "manual-commit",
+  "created_at": "2026-12-19T15:07:57.949063Z",
+  "branch": "alee/since-same-fileset",
+  "checkpoints_count": 1,
+  "save_step_count": 2,
+  "files_touched": [
+    "docs/SAFETY.md",
+    "src/archy/diff_since.py",
+    "src/archy/smell_diff.py",
+    "tests/test_safety_claims.py"
+  ],
+  "agent": "Claude Code",
+  "model": "claude-sonnet-5-5",
+  "turn_id": "dec26d4a766f",
+  "token_usage": {
+    "input_tokens": 3954,
+    "cache_creation_tokens": 3335810,
+    "cache_read_tokens": 399903362,
+    "output_tokens": 980019,
+    "api_call_count": 1943
+  },
+  "skill_events_version": 1,
+  "skill_events": [
+    {
+      "id": "prompt-skill-claude-code-loop-2026-12-18T16:22:59.532677Z",
+      "event_type": "prompt_invocation",
+      "skill": {
+        "name": "loop"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "prompt_slash_command",
+        "confidence": "explicit"
+      },
+      "turn_id": "195c753605b7",
+      "timestamp": "2026-12-18T16:22:59.532677Z",
+      "native": {
+        "command": "/loop"
+      },
+      "collapse": {
+        "target": "user_message",
+        "label": "/loop",
+        "default_collapsed": true
+      }
+    },
+    {
+      "id": "claude-skill-toolu_011fL9ASDLjgnz46acbYN167",
+      "event_type": "tool_invocation",
+      "skill": {
+        "name": "deepwork:review"
+      },
+      "source": {
+        "agent": "claude-code",
+        "signal": "skill_tool_use",
+        "confidence": "explicit"
+      },
+      "turn_id": "dec26d4a766f",
+      "transcript_anchor": {
+        "unit": "line",
+        "start": 710,
+        "end": 711,
+        "entry_ids": [
+          "6b7c4ee8-ea37-4fc9-9df1-7059ee5134d3"
+        ],
+        "tool_use_id": "toolu_011fL9ASDLjgnz46acbYN167"
+      },
+      "native": {
+        "tool_name": "Skill",
+        "tool_use_id": "toolu_011fL9ASDLjgnz46acbYN167"
+      },
+      "collapse": {
+        "target": "tool_pair",
+        "label": "Skill: deepwork:review",
+        "default_collapsed": true
+      }
+    }
+  ],
+  "session_metrics": {
+    "turn_count": 53
+  },
+  "initial_attribution": {
+    "calculated_at": "2026-12-19T15:07:56.490551Z",
+    "agent_lines": 17,
+    "agent_removed": 11,
+    "human_added": 0,
+    "human_modified": 6,
+    "human_removed": 0,
+    "total_committed": 21,
+    "total_lines_changed": 36,
+    "agent_percentage": 77.77777777777779,
+    "metric_version": 2
+  },
+  "prompt_attributions": [
+    {
+      "checkpoint_number": 2,
+      "user_lines_added": 0,
+      "user_lines_removed": 0,
+      "agent_lines_added": 0,
+      "agent_lines_removed": 0
+    },
+    {
+      "checkpoint_number": 3,
+      "user_lines_added": 10,
+      "user_lines_removed": 4,
+      "agent_lines_added": 23,
+      "agent_lines_removed": 13,
+      "user_added_per_file": {
+        ".cursor/mcp.json": 3,
+        ".gemini/settings.json": 3,
+        "src/archy/layers_config.py": 2,
+        "src/archy/smell_diff.py": 2
+      },
+      "user_removed_per_file": {
+        "src/archy/layers_config.py": 2,
+        "src/archy/smell_diff.py": 2
+      }
+    }
+  ]
+}

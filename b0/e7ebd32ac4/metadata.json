@@ -1,0 +1,28 @@
+{
+  "cli_version": "0.7.7",
+  "checkpoint_id": "b0e7ebd32ac4",
+  "strategy": "manual-commit",
+  "branch": "alee/since-same-fileset",
+  "checkpoints_count": 1,
+  "files_touched": [
+    "docs/SAFETY.md",
+    "src/archy/diff_since.py",
+    "src/archy/smell_diff.py",
+    "tests/test_safety_claims.py"
+  ],
+  "sessions": [
+    {
+      "metadata": "/b0/e7ebd32ac4/0/metadata.json",
+      "transcript": "/b0/e7ebd32ac4/0/full.jsonl",
+      "content_hash": "/b0/e7ebd32ac4/0/content_hash.txt",
+      "prompt": "/b0/e7ebd32ac4/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 3954,
+    "cache_creation_tokens": 3335810,
+    "cache_read_tokens": 399903362,
+    "output_tokens": 980019,
+    "api_call_count": 1943
+  }
+}
