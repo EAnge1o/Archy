@@ -1,0 +1,23 @@
+{
+  "cli_version": "0.7.7",
+  "checkpoint_id": "88c215632ae2",
+  "strategy": "manual-commit",
+  "branch": "alee/fix-ref-scan-test-flake",
+  "checkpoints_count": 5,
+  "files_touched": null,
+  "sessions": [
+    {
+      "metadata": "/88/c215632ae2/0/metadata.json",
+      "transcript": "/88/c215632ae2/0/full.jsonl",
+      "content_hash": "/88/c215632ae2/0/content_hash.txt",
+      "prompt": "/88/c215632ae2/0/prompt.txt"
+    }
+  ],
+  "token_usage": {
+    "input_tokens": 4144,
+    "cache_creation_tokens": 3520689,
+    "cache_read_tokens": 422401855,
+    "output_tokens": 1014444,
+    "api_call_count": 2033
+  }
+}
